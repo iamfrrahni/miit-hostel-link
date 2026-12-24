@@ -1,8 +1,5 @@
 # miit-hostel-link
 AFC assessment: MPV taxi for the MIIT  hostel route (Individual Assigment)
-# MIIT Hostel Link
-
-A prototype website for booking and paying for MPV taxis between UniKL MIIT and three student residences: Residensi RAH, Jalan Tandok and Jalan Pantai Endah.
 
 **Live site:** https://lucent-pothos-1f7bd0.netlify.app 
 
